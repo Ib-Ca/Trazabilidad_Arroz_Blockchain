@@ -1,0 +1,6 @@
+{
+  "index": { "fields": ["docType", "fecha", "origen_finca"] },
+  "name": "idxRecepDocFechaOrigen",
+  "ddoc": "ddocRecepDocFechaOrigen",
+  "type": "json"
+}

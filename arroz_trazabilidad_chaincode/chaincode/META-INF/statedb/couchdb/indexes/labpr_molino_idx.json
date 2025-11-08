@@ -1,0 +1,6 @@
+{
+  "index": { "fields": ["docType", "nFact", "molino"] },
+  "name": "idxLabPrFactMolino",
+  "ddoc": "ddocLabPrFactMolino",
+  "type": "json"
+}

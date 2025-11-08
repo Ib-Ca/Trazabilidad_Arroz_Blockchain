@@ -1,0 +1,6 @@
+{
+  "index": { "fields": ["docType", "nLote", "empresaProductora"] },
+  "name": "idxLabRecLoteEmpresa",
+  "ddoc": "ddocLabRecLoteEmpresa",
+  "type": "json"
+}

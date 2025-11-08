@@ -1,0 +1,6 @@
+{
+  "index": { "fields": ["docType", "hora", "variedad", "molinero_turno"] },
+  "name": "idxMolienda",
+  "ddoc": "ddocMolienda",
+  "type": "json"
+}

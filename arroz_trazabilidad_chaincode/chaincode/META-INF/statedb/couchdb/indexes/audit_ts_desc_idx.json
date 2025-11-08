@@ -1,0 +1,6 @@
+{
+  "index": { "fields": ["docType", "ts"] },
+  "ddoc": "ddocAuditTs",
+  "name": "idxAuditTs",
+  "type": "json"
+}

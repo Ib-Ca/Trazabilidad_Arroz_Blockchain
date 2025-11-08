@@ -1,0 +1,21 @@
+./network.sh deployCC \
+  -c foodtrace \
+  -ccn ricechaincode \
+  -ccp ~/Desktop/TrazabilidadBlockchain/arroz_trazabilidad_chaincode/chaincode \
+  -ccl go
+
+
+
+source scripts/fabric-env.sh
+useOrg1
+
+./network.sh down
+./network.sh up createChannel -c foodtrace -ca
+./network.sh deployCC -c foodtrace -ccn ricechaincode -ccp ~/Desktop/TrazabilidadBlockchain/arroz_trazabilidad_chaincode/chaincode -ccl go
+
+
+
+docker run --name dozzle -d --volume=/var/run/docker.sock:/var/run/docker.sock -p 8080:8080 amir20/dozzle:latest
+
+
+

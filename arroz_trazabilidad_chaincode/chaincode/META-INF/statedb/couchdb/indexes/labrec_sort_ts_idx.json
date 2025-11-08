@@ -1,0 +1,6 @@
+{
+  "index": { "fields": ["docType", "fechaEntrada"] },
+  "name": "idxLabRecSortFecha",
+  "ddoc": "ddocLabRecSortFecha",
+  "type": "json"
+}
